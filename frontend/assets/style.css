@@ -2650,3 +2650,17 @@ Animation utility classes */
     transform: translateY(1px);
 }
 
+/*Google logo and text inside Continue with Google button */
+section[data-testid="stSidebar"] [data-testid="stLinkButton"] a::before {
+    content: "";
+    display: inline-block;
+    width: 16px;
+    height: 17px;
+    margin-left: 17px !important;   
+    margin-right: -4px !important;  
+    flex-shrink: 0;
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: center;
+    background-image: url("data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI+PHBhdGggZmlsbD0iIzQyODVGNCIgZD0iTTIzLjc0NSAxMi4yN2MwLS43OS0uMDctMS41NC0uMTktMi4yN2gtMTEuM3Y0LjUxaDYuNDdjLS4yOSAxLjQ4LTEuMTQgMi43My0yLjQgMy41OHYzaDMuODZjMi4yNi0yLjA5IDMuNTYtNS4xNyAzLjU2LTguODJ6Ii8+PHBhdGggZmlsbD0iIzM0QTg1MyIgZD0iTTEyLjI1NSAyNGMzLjI0IDAgNS45NS0xLjA4IDcuOTMtMi45MWwtMy44Ni0zYy0xLjA4LjcyLTIuNDUgMS4xNi00LjA3IDEuMTYtMy4xMyAwLTUuNzgtMi4xMS02LjczLTQuOTZoLTMuOTh2My4wOUMzLjUxNSAyMS4zIDcuNTY1IDI0IDEyLjI1NSAyNHoiLz48cGF0aCBmaWxsPSIjRkJCQzA1IiBkPSJNNS41MjUgMTQuMjljLS4yNS0uNzItLjM4LTEuNDktLjM4LTIuMjlzLjE0LTEuNTcuMzgtMi4yOVY2LjYyaC0zLjk4YTExLjg2IDExLjg2IDAgMDAwIDEwLjc2bDMuOTgtMy4wOXoiLz48cGF0aCBmaWxsPSIjRUE0MzM1IiBkPSJNMTIuMjU1IDQuNzVjMS43NyAwIDMuMzUuNjEgNC42IDEuOGwzLjQyLTMuNDJDMTguMjA1IDEuMTkgMTUuNDk1IDAgMTIuMjU1IDBjLTQuNjkgMC04Ljc0IDIuNy0xMC43MSA2LjYybDMuOTggMy4wOWMuOTUtMi44NSAzLjYtNC45NiA2LjczLTQuOTZ6Ii8+PC9zdmc+");
+}
